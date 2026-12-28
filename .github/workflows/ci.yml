@@ -10,9 +10,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: slot-booking-app
+    
 
     steps:
       - name: Checkout repository
